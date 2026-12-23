@@ -1,4 +1,4 @@
-
+css
 * {
     margin: 0;
     padding: 0;
@@ -121,6 +121,7 @@ footer {
 }
 
 @media(max-width:600px) {
+
     nav a {
         display: inline-block;
         margin: 5px;
@@ -136,3 +137,4 @@ footer {
         font-size: 25px;
     }
 }
+
